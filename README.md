@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./banner.png" alt="Cyber Snoopy — Software Engineer / Ethical Hacker" width="50%">
+<img src="./banner.png" alt="Psychodelic — Software Engineer / Ethical Hacker" width="50%">
 
 </div>
 
@@ -28,14 +28,14 @@ I use Linux like I would walk.
 
 <p>
 
-🧠 ~1 year of reverse engineering in games and software<br>
+🧠 ~5 year of reverse engineering in games and software<br>
 ⚡ Apps · Kali Linux · Games · Software · Malware
 
 </p>
 
 <p>
 
-<a href="https://github.com/SnoopyDev0">
+<a href="https://github.com/psychodelicDEV">
 <img src="https://img.shields.io/badge/GitHub-0d0620?style=for-the-badge&logo=github&logoColor=2ee6ff">
 </a>
 
