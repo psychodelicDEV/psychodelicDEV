@@ -15,7 +15,7 @@
 
 <td width="43%" valign="middle">
 
-<h2>> Cyber Snoopy<code>_</code></h2>
+<h2>> Psychodelic<code>_</code></h2>
 
 <h3>🧬 Software Engineer / Ethical Hacker</h3>
 
